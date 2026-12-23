@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": ["Bash(npm ci)", "Bash(npm test *)", "Bash(uv sync --locked)"],
+    "ask":   ["Bash(npm install *)", "Bash(uv add *)", "Bash(pip install *)"],
+    "deny":  ["Bash(npm publish *)", "Read(~/.npmrc)", "Read(~/.ssh/**)"]
+  }
+}

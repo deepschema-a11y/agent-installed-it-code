@@ -1,0 +1,11 @@
+# test.yml (GitHub Actions sketch)
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: npm ci
+      - run: npm test

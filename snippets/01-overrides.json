@@ -1,0 +1,1 @@
+{ "overrides": { "some-transitive-package": "2.4.1" } }
